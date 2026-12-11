@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { places, pathFor, languageIndex, regions } from '../../../data/nearby';
 import { placeNote } from '../../../data/nearby-notes';
+import { practicalFor } from '../../../data/nearby-practical';
 import { guideFor } from '../../../data/nearby-guides';
 import gallery from '../../../data/nearby-gallery.json';
 import { managementFor } from '../../../data/nearby-management';
@@ -35,7 +36,23 @@ const rating = ratings[place.slug];
 const date = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'UTC' })
   .format(new Date(ratingData.checkedOn));
 const ratingText = rating && `${rating.score.toLocaleString(lang, { minimumFractionDigits: 1 })} / 5 · ${rating.count.toLocaleString(lang)} ${label('reviewCount')}`;
-const fee = place.fee === '0' ? label('free') : place.fee ? `${label('adult')} ₩${Number(place.fee).toLocaleString(lang)}` : undefined;
+const practical = practicalFor(place, lang);
+const fee = typeof practical.admission === 'string' ? practical.admission :
+  practical.admission === 0 ? label('free') :
+  practical.admission ? `${label('adult')} ₩${practical.admission.toLocaleString(lang)}` : undefined;
+const visit = guide?.visit ?? practical.visit ?? advice;
+const directions = guide?.transport;
+const highlights = guide?.highlights ?? practical.highlights ?? description;
+const [history, ...observations] = highlights.match(/[^.。!?！？]+[.。!?！？]?/g) ?? [highlights];
+const feature = observations.join('').trim() || history;
+const photoAdvice = guide?.photo ?? photoTip;
+const photoStops: Record<string, number> = {
+  'sokcho-museum': 1, 'sokcho-beach': 1, 'cheongchoho-lake': 1, 'seorak-sunrise-park': 2,
+  'daepo-port': 1, 'chilsung-boatyard': 2, 'jangsa-port': 1, 'wanggok-village': 1,
+  'sokcho-fishery-market': 1, 'namae-port': 1, 'oeongchi-coastal-trail': 1,
+  'cheoksan-spa': 0, 'surfyy-beach': 0, 'osan-ri-prehistory-museum': 1,
+};
+const photoStop = route[photoStops[place.slug] ?? route.length - 1];
 const connections = [
   ['hwajinpo-lake', 'hwajinpo-beach', 'geonbongsa-temple'],
   ['songjiho-observatory', 'songjiho-beach', 'wanggok-village', 'sottongnyeong-village'],
@@ -79,71 +96,104 @@ const breadcrumb = {
     <header class:list={['guide-hero rounded-2xl overflow-hidden border', { 'has-photo': place.photo }]}>
       {place.photo && <img src={place.photo} alt={name} fetchpriority="high" />}
       <div class="p-6 sm:p-9">
-        <p class="mb-2">{area}</p>
         <h1 class="font-display text-4xl sm:text-5xl font-semibold">{name}</h1>
-        <p class="mt-3 leading-relaxed">{description}</p>
+        <p class="mt-2">{area} · {practical.category}</p>
         <div class="mt-4 flex flex-wrap gap-x-5 gap-y-2">
-          <a href={place.map}>{mapLabel}</a>
           <a href="#reviews">{ratingText ?? label('reviews')}</a>
+          <a href={place.map}>{mapLabel}</a>
         </div>
-        {place.hours && <p class="mt-3">{label('hours')} · {place.hours}</p>}
+        <p class="mt-3">
+          <strong>{label('hours')}</strong> · {practical.hours || <a href={practical.source}>{label('options')}</a>}
+        </p>
       </div>
     </header>
     {place.photoSource && <p class="mt-2 text-sm"><a href={place.photoSource}>{label('photoSource')}</a></p>}
     <div class="max-w-3xl mx-auto py-8">
-      <section id="about" class:list={[{ 'facts management rounded-xl border p-5 sm:p-6': management || manager }]}>
+      <section id="explore">
+        <h2>{label('explore')} · {name}</h2>
+        <p>{description}</p>
+      </section>
+      <section>
+        <h2>{label('advice')}</h2>
+        <p>{visit}</p>
+      </section>
+      <section>
+        <h2>{label('features')}</h2>
+        <p>{feature}</p>
+      </section>
+      <section id="about" class="facts management rounded-xl border p-5 sm:p-6">
         <h2>{label('about')} · {name}</h2>
         {management ? (
-          <div class="mb-4">
+          <>
             <p><strong>{label('operator')}</strong> · {management.summary}</p>
             <ul class="flex flex-wrap gap-x-4 text-sm">
               {management.sources.map((source, i) => (
                 <li><a href={source}>{label('managementSource')}{management.sources.length > 1 && ` ${i + 1}`}</a></li>
               ))}
             </ul>
-          </div>
-        ) : manager && <p><strong>{label('operator')}</strong> · {manager}</p>}
-        <p>{description}</p>
-        {note && <p>{note}</p>}
+          </>
+        ) : (
+          <>
+            <p>{manager ? <><strong>{label('operator')}</strong> · {manager}</> : <>{area} · {practical.category}</>}</p>
+            <a href={place.source}>{label('source')}</a>
+          </>
+        )}
       </section>
-      {guide && (
-        <section id="highlights">
-          <h2>{label('highlights')}</h2>
-          <p>{guide.highlights}</p>
-        </section>
-      )}
-      <section>
+      <section id="facts">
         <h2>{label('facts')}</h2>
         <dl class="facts p-4 sm:p-6 rounded-xl border space-y-3">
+          <div><dt>{label('type')}</dt><dd>{practical.category}</dd></div>
           <div><dt>{label('area')}</dt><dd>{area}</dd></div>
           <div><dt>{label('address')}</dt><dd lang="ko">{place.address}</dd></div>
-          <div><dt>{label('hours')}</dt><dd>{place.hours || <a href={place.source}>{label('details')}</a>}</dd></div>
-          <div><dt>{label('fees')}</dt><dd>{fee ?? <a href={place.source}>{label('details')}</a>}</dd></div>
+          <div><dt>{label('duration')}</dt><dd>{practical.duration}</dd></div>
+          <div><dt>{label('hours')}</dt><dd>{practical.hours || <a href={practical.source}>{label('options')}</a>}</dd></div>
+          <div><dt>{label('fees')}</dt><dd>{fee ?? <a href={practical.source}>{label('details')}</a>}</dd></div>
         </dl>
+      </section>
+      <section id="hours">
+        <h2>{label('hours')}</h2>
+        {practical.hours && <p>{practical.hours}</p>}
+        <a href={practical.source}>{label('options')}</a>
+      </section>
+      <section id="admission">
+        <h2>{label('fees')}</h2>
+        {fee && <p>{fee}</p>}
+        <a href={practical.source}>{label('details')}</a>
       </section>
       <section>
         <h2>{label('transport')}</h2>
-        <p>{guide?.transport ?? label('bus')}</p>
-        <p lang="ko">{place.address}</p>
+        {directions && <p>{directions}</p>}
+        <p><strong>{label('arrivalPoint')}</strong> · {route[0]}</p>
+        <p>{label('bus')}</p>
         <a href={place.map}>{mapLabel}</a>
       </section>
-      <section>
-        <h2>{label('advice')}</h2>
-        <p>{guide?.visit ?? advice}</p>
+      <section id="highlights">
+        <h2>{label('story')}</h2>
+        <p>{history}</p>
+        {note && <p>{note}</p>}
       </section>
       <section>
         <h2>{label('route')}</h2>
         <ol class="list-decimal pl-6 space-y-2">{route.map((stop) => <li>{stop}</li>)}</ol>
       </section>
       <section>
+        <h2>{label('conditions')}</h2>
+        <p>{advice}</p>
+      </section>
+      <section>
         <h2>{label('photos')}</h2>
-        <p>{guide?.photo ?? photoTip}</p>
+        {!guide && <p><strong>{label('photoPoint')}</strong> · {photoStop}</p>}
+        <p>{photoAdvice}</p>
         {extraPhoto && (
           <figure class="mt-4">
             <img class="w-full rounded-xl" src={extraPhoto.file} alt={name} loading="lazy" decoding="async" />
             <figcaption class="mt-2 text-sm"><a href={extraPhoto.source}>{label('photoSource')}</a></figcaption>
           </figure>
         )}
+      </section>
+      <section>
+        <h2>{label('lodging')}</h2>
+        <p>{practical.lodging}</p>
       </section>
       <section id="reviews">
         <h2>{label('reviews')}</h2>
@@ -155,22 +205,21 @@ const breadcrumb = {
         )}
         <a href={rating?.source ?? place.map}>{label('reviewLink')}</a>
       </section>
-      <section>
+      <section id="directions">
+        <h2>{label('directions')}</h2>
+        <p lang="ko">{place.address}</p>
+        <a href={place.map}>{mapLabel}</a>
+      </section>
+      <section id="faq">
         <h2>{label('faq')}</h2>
         <details><summary>{label('qRoute')}</summary><p>{route[0]}</p></details>
-        <details><summary>{label('qPhoto')}</summary><p>{guide?.photo ?? photoTip}</p></details>
-        <details><summary>{label('qFee')}</summary><p>{fee ?? <a href={place.source}>{label('details')}</a>}</p></details>
-        <details><summary>{label('qHours')}</summary><p>{place.hours && <>{place.hours} · </>}<a href={place.source}>{label('details')}</a></p></details>
+        <details><summary>{label('qPhoto')}</summary><p>{photoAdvice}</p></details>
+        <details><summary>{label('qFee')}</summary><p>{fee ?? <a href={practical.source}>{label('details')}</a>}</p></details>
+        <details><summary>{label('qHours')}</summary><p>{practical.hours && <>{practical.hours} · </>}<a href={practical.source}>{label('options')}</a></p></details>
         <details><summary>{label('qMap')}</summary><p lang="ko">{place.address}</p></details>
-        {guide && <details><summary>{guide.question}</summary><p>{guide.answer}</p></details>}
+        <details><summary>{label('qDuration')}</summary><p>{practical.duration}</p></details>
+        <details><summary>{guide?.question ?? label('qPlan')}</summary><p>{guide?.answer ?? visit}</p></details>
       </section>
-      {guide && (
-        <section>
-          <h2>{label('directions')}</h2>
-          <p lang="ko">{place.address}</p>
-          <a href={place.map}>{mapLabel}</a>
-        </section>
-      )}
       <section>
         <h2>{label('sameArea')}</h2>
         <ul class="space-y-2 mb-4">
