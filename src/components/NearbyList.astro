@@ -1,0 +1,36 @@
+---
+import { areas, places, regions, languageIndex, pathFor, type Lang } from '../data/nearby';
+import { copy } from '../data/nearby-copy';
+
+interface Props {
+  lang: Lang;
+  preview?: boolean;
+}
+const { lang, preview = false } = Astro.props;
+const { label } = copy(lang);
+const index = languageIndex[lang];
+---
+<section id="nearby" class="section-padding" style="background: var(--bg-secondary);">
+  <div class="max-w-6xl mx-auto px-4">
+    {preview
+      ? <h2 class="font-display text-3xl sm:text-4xl font-semibold">{label('directory')}</h2>
+      : <h1 class="font-display text-4xl sm:text-5xl font-semibold">{label('directory')}</h1>}
+    <p class="mt-4 leading-relaxed">{label('directoryIntro')}</p>
+    {areas.map((area) => (
+      <div class="mt-8">
+        {preview
+          ? <h3 class="font-display text-xl mb-3">{regions[area][index]}</h3>
+          : <h2 class="font-display text-xl mb-3">{regions[area][index]}</h2>}
+        <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {places.filter((place) => place.area === area).slice(0, preview ? 2 : undefined).map((place) => (
+            <li class="rounded-xl border p-4" style="border-color: var(--border-color); background: var(--card-bg);">
+              <a class="font-semibold underline underline-offset-4" href={pathFor(lang, place.slug)}>{place.names[index]}</a>
+              {!preview && <p class="mt-2 text-sm leading-relaxed">{place.intro[index]}</p>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+    {preview && <a class="inline-block mt-6 font-semibold underline underline-offset-4" href={pathFor(lang)}>{label('directoryLink')}</a>}
+  </div>
+</section>

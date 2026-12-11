@@ -1,0 +1,31 @@
+sokcho-lighthouse|대나무길 → 흰 등대 → 전망대|Bamboo steps → white lighthouse → lookout|竹林台阶 → 白色灯塔 → 展望台|竹林の階段 → 白い灯台 → 展望台
+sokcho-museum|어촌 생활 전시 → 청호동 재현 골목|Fishing-village exhibits → reconstructed Cheongho-dong alley|渔村展览 → 青湖洞复原巷道|漁村の展示 → 青湖洞の再現路地
+sokcho-beach|해변 중앙 입구 → 모래사장 → 외옹치 방향|Central entrance → main beach → Oeongchi end|中央入口 → 沙滩 → 外瓮峙方向|中央入口 → 砂浜 → 外甕峙方面
+cheongchoho-lake|호숫가 → 연결 다리 → 청초정|Lakeside → footbridge → Cheongchojeong Pavilion|湖畔 → 连桥 → 青草亭|湖畔 → 連絡橋 → 青草亭
+seorak-sunrise-park|공원 입구 → 야외 조각 → 바닷가 길|Park entrance → outdoor sculptures → seafront path|公园入口 → 露天雕塑 → 滨海步道|公園入口 → 屋外彫刻 → 海辺の遊歩道
+sokcho-expo-tower|타워 입구 → 전망층 → 청초호|Tower entrance → observation floor → Cheongchoho shore|塔入口 → 观景层 → 青草湖畔|タワー入口 → 展望階 → 青草湖畔
+daepo-port|포구 입구 → 안벽 옆 보행로 → 해산물 거리|Harbor entrance → walkway by the quay → seafood street|港口入口 → 泊船区旁步道 → 海鲜街|港の入口 → 岸壁沿いの歩道 → 海鮮通り
+museum-x|매표 → 몰입형 영상 → 상호작용 전시|Ticket desk → immersive video → interactive exhibits|售票处 → 沉浸式影像 → 互动展区|チケット売り場 → 没入型映像 → 体験型展示
+chilsung-boatyard|조선소 입구 → 옛 작업장 → 호수 쪽|Boatyard entrance → former workshop → lakeside|造船所入口 → 旧作业场 → 临湖一侧|造船所入口 → 旧作業場 → 湖側
+cheoksan-spa|관광로 288 → 온천장 접수 → 목욕 시설|288 Gwangwang-ro → spa reception → baths|观光路 288 号 → 温泉接待处 → 浴场|観光路288 → 温泉の受付 → 浴場
+songjiho-beach|해수욕장 입구 → 모래사장 → 석호 쪽 갈림길|Beach entrance → sandy shore → junction for the lagoon|海水浴场入口 → 沙滩 → 潟湖方向路口|海水浴場入口 → 砂浜 → 潟湖方面の分岐
+goseong-unification-observatory|통일안보공원 출입신고 → 지정 도로 → 전망타워|Register at Unification Security Park → designated road → observation tower|统一安保公园申报 → 指定道路 → 展望塔|統一安保公園で申告 → 指定道路 → 展望塔
+ulsanbawi-rock|소공원 → 흔들바위 → 울산바위 계단|Sogongwon → Heundeulbawi Rock → Ulsanbawi stairs|小公园 → 摇摆岩 → 蔚山岩台阶|小公園 → 揺岩 → 蔚山岩の階段
+jangsa-port|해안길 → 포구 보행로 → 식당가|Coast road → harbor walkway → restaurant street|海岸路 → 港边步道 → 餐馆街|海岸路 → 港沿いの歩道 → 飲食店街
+sinheungsa-temple|소공원 → 통일대불 → 사찰 전각|Sogongwon → Great Unification Buddha → temple halls|小公园 → 统一大佛 → 寺院殿阁|小公園 → 統一大仏 → 伽藍
+wanggok-village|마을 입구 → 돌담길 → 전통 가옥|Village entrance → stone-walled lanes → traditional houses|村口 → 石墙巷道 → 传统民居|集落入口 → 石塀の路地 → 伝統家屋
+surfyy-beach|입구 → 강습 접수 → 지정 해변 구역|Entrance → lesson check-in → designated beach area|入口 → 课程签到 → 指定海滩区|入口 → レッスン受付 → 指定された浜の区画
+sokcho-fishery-market|시장 입구 → 먹거리 골목 → 수산물 구역|Market entrance → snack lanes → seafood counters|市场入口 → 小吃街 → 水产区|市場入口 → 軽食の通り → 魚介の売り場
+hajodae|곶 입구 → 정자 쪽 길 → 소나무 전망|Headland entrance → pavilion path → view of the coastal pine|岬角入口 → 通往亭子的步道 → 海松观景处|岬の入口 → 東屋への道 → 海岸の松が見える場所
+gonghyeonjin-beach|마을 입구 → 1리 해변 표지 → 모래사장|Village entrance → 1-ri beach sign → sandy shore|村口 → 一里海滩标志 → 沙滩|集落入口 → 1里海岸の標識 → 砂浜
+ingu-beach|인구항길 → 모래사장 → 죽도 방향|Inguhang-gil → sandy shore → Jukdo end|仁邱港路 → 沙滩 → 竹岛方向|仁邱港路 → 砂浜 → 竹島方面
+ayajin-beach|해변 입구 → 모래사장 중앙 → 바위 전망|Beach entrance → middle of the sand → view toward the rocks|海滩入口 → 沙滩中央 → 礁石观景处|海岸入口 → 砂浜中央 → 岩場の眺め
+osan-ri-prehistory-museum|매표 → 출토품 전시 → 신석기 생활 전시|Ticket desk → excavated finds → Neolithic life displays|售票处 → 出土文物展 → 新石器生活展|チケット売り場 → 出土品展示 → 新石器時代の暮らし
+naksan-beach|해변 진입로 → 모래사장 → 낙산항 방향|Beach access → sand → Naksan Port end|海滩入口 → 沙滩 → 洛山港方向|海岸入口 → 砂浜 → 洛山港方面
+namae-port|포구 입구 → 항구 보행로 → 방파제 전망|Harbor entrance → public walkway → view toward the breakwater|港口入口 → 公共步道 → 防波堤观景处|港の入口 → 歩道 → 防波堤の眺め
+oeongchi-coastal-trail|외옹치항 입구 → 해안 데크 → 속초해변 방면|Oeongchi Port entrance → coastal boardwalk → Sokcho Beach end|外瓮峙港侧入口 → 海岸栈道 → 束草海滩方向|外甕峙港側の入口 → 海岸デッキ → 束草海水浴場方面
+hwajinpo-beach|해변 진입로 → 모래사장 → 석호 쪽 육지|Beach access → sandy shore → landward side toward the lagoon|海滩入口 → 沙滩 → 朝向潟湖的陆侧|海岸入口 → 砂浜 → 潟湖側の陸地
+naksansa-temple|사찰 입구 → 전각 → 해수관음상|Temple entrance → halls → seaside Guanyin statue|寺院入口 → 殿阁 → 海水观音像|寺院入口 → 伽藍 → 海水観音像
+abai-village|청호동 골목 → 물길 → 갯배 선착장|Cheongho-dong lanes → waterfront → Gaetbae landing|青湖洞街巷 → 水道岸边 → 手拉渡船码头|青湖洞の路地 → 水路沿い → ケッペの船着き場
+seorak-beach|뒷나루길 → 해수욕장 입구 → 모래사장|Dwinnaru road → beach entrance → sandy shore|后渡口路 → 海水浴场入口 → 沙滩|ティンナルの道 → 海水浴場入口 → 砂浜
+seoraksan-cable-car|소공원 하부역 → 곤돌라 → 상부역|Lower station at Sogongwon → gondola → upper station|小公园下站 → 缆车车厢 → 上站|小公園の下部駅 → ゴンドラ → 上部駅

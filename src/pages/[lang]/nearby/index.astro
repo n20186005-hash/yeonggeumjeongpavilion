@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import NearbyList from '../../../components/NearbyList.astro';
+import { languagesList } from '../../../i18n/ui';
+import { copy } from '../../../data/nearby-copy';
+
+export function getStaticPaths() {
+  return languagesList.map((lang) => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+const { label } = copy(lang);
+---
+<BaseLayout title={label('directory')} description={label('directoryIntro')} path="nearby">
+  <NearbyList lang={lang} />
+</BaseLayout>

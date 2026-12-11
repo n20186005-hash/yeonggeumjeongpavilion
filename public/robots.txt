@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeonggeumjeongpavilion.com/sitemap.xml

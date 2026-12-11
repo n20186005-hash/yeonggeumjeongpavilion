@@ -10,9 +10,11 @@ interface Props {
   title: string;
   description: string;
   path?: string;
+  structuredData?: object[];
+  socialImage?: string;
 }
 
-const { title, description, path = '' } = Astro.props;
+const { title, description, path = '', structuredData, socialImage } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = buildAlternates(path);
@@ -108,13 +110,15 @@ const jsonLd = {
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
+    {socialImage && <meta property="og:image" content={socialImage} />}
     <meta name="twitter:card" content="summary_large_image" />
 
     <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXX" />
     <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
 
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>
+    {(structuredData ?? (path ? [] : [jsonLd, breadcrumbLd])).map((item) => (
+      <script type="application/ld+json" is:inline set:html={JSON.stringify(item).replaceAll('<', '\\u003c')}></script>
+    ))}
 
     <script is:inline>
       (function () {

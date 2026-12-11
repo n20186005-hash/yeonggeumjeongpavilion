@@ -17,6 +17,7 @@ import HiddenRules from '../../components/HiddenRules.astro';
 import Reviews from '../../components/Reviews.astro';
 import MapEmbed from '../../components/MapEmbed.astro';
 import DeepDive from '../../components/DeepDive.astro';
+import NearbyList from '../../components/NearbyList.astro';
 import FAQ from '../../components/FAQ.astro';
 import { getI18n, languagesList } from '../../i18n/ui';
 
@@ -63,4 +64,5 @@ const faqLd = (() => {
   <Gallery />
   <FeaturedQuotes />
   <Reviews />
+  <NearbyList lang={Astro.params.lang} preview />
 </BaseLayout>
