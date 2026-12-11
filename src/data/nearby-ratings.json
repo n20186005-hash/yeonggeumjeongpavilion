@@ -1,0 +1,190 @@
+{
+  "checkedOn": "2026-12-11",
+  "places": {
+    "sokcho-lighthouse": {
+      "score": 4.3,
+      "count": 877,
+      "source": "https://www.google.com/maps/place/Sokcho+Lighthouse/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bc0e94bdde21:0x9713df8d33326159!16s%2Fg%2F1tdvk045"
+    },
+    "sokcho-museum": {
+      "score": 4.3,
+      "count": 1205,
+      "source": "https://www.google.com/maps/place/%EC%86%8D%EC%B4%88%EC%8B%9C%EB%A6%BD%EB%B0%95%EB%AC%BC%EA%B4%80/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bcef41461e0b:0x4f2a7949f014f224!16s%2Fg%2F11b6gp_460"
+    },
+    "sokcho-beach": {
+      "score": 4.3,
+      "count": 7629,
+      "source": "https://www.google.com/maps/place/Sokcho+Beach/data=!4m5!3m4!1s0x5fd8bc74072192fd:0xadaa1c69f6fee32f!16s%2Fg%2F11c1ww949k!19sChIJ_ZIhB3S82F8RL-P-9mkcqq0"
+    },
+    "cheongchoho-lake": {
+      "score": 4.4,
+      "count": 66,
+      "source": "https://www.google.com/maps/place/Seiso-ko/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bb81a1f66d01:0x7f984cc3ef55982!16s%2Fg%2F1q6hmj2_d"
+    },
+    "seorak-sunrise-park": {
+      "score": 4.2,
+      "count": 1196,
+      "source": "https://www.google.com/maps/place/%EC%84%A4%EC%95%85%ED%95%B4%EB%A7%9E%EC%9D%B4%EA%B3%B5%EC%9B%90/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8badb8d7a60ad:0x191f063c2f0b9981!16s%2Fg%2F1vrq9gp3"
+    },
+    "sokcho-expo-tower": {
+      "score": 3.9,
+      "count": 2106,
+      "source": "https://www.google.com/maps/place/Expo+Tower/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bb7c014aa165:0xae938a1606191bd8!16s%2Fg%2F1tkmmd5n"
+    },
+    "daepo-port": {
+      "score": 3.7,
+      "count": 185,
+      "source": "https://www.google.com/maps/place/Daiho-ko/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bb1c1cbe8e4b:0x66c1b15489d6ea85!16s%2Fg%2F1213vf_s"
+    },
+    "museum-x": {
+      "score": 4.6,
+      "count": 519,
+      "source": "https://www.google.com/maps/place/Museum+X/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bdd2cc84515d:0x159033d94a23a3de!16s%2Fg%2F11v4630fp5"
+    },
+    "chilsung-boatyard": {
+      "score": 4.1,
+      "count": 2384,
+      "source": "https://www.google.com/maps/place/Chilsung+Boatyard/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bc7fbb791017:0x52c92eb0af38f2ca!16s%2Fg%2F1tdx_qwc"
+    },
+    "cheoksan-spa": {
+      "score": 3.8,
+      "count": 861,
+      "source": "https://www.google.com/maps/place/%EC%B2%99%EC%82%B0%EC%98%A8%EC%B2%9C%EC%9E%A5/data=!3m1!1e3!4m7!3m6!1s0x5fd8bcbbca0405ab:0x840cf47a95b6f8e9!5m2!4m1!1i2!16s%2Fg%2F1v3kmxgh"
+    },
+    "songjiho-beach": {
+      "score": 4.3,
+      "count": 824,
+      "source": "https://www.google.com/maps/place/Songjiho+beach/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8eb557470a727:0x9f6d5f5b306594c0!16s%2Fg%2F1vg6tl1w"
+    },
+    "goseong-unification-observatory": {
+      "score": 4.3,
+      "count": 7558,
+      "source": "https://www.google.com/maps/place/Goseong+Unification+Observation+Tower/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd85137bc21b7cd:0x89f99cd74c63c783!16s%2Fg%2F120txg8p"
+    },
+    "ulsanbawi-rock": {
+      "score": 4.8,
+      "count": 146,
+      "source": "https://www.google.com/maps/place/Ulsanbawi/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8a2b0d1d57971:0x14564465d493f9a4!16s%2Fg%2F11gjtyvprj"
+    },
+    "jangsa-port": {
+      "score": 4.2,
+      "count": 103,
+      "source": "https://www.google.com/maps/place/%EC%9E%A5%EC%82%AC%ED%95%AD/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bc26a80cabc7:0x17ff0eb60ca39e03!16s%2Fg%2F122x8h8q"
+    },
+    "sinheungsa-temple": {
+      "score": 4.2,
+      "count": 3528,
+      "source": "https://www.google.com/maps/place/Seoraksan+Sinheungsa+Temple/data=!4m5!3m4!1s0x5fd8a2e02eebfe69:0xc49962241253618b!16zL20vMGM4X2hy!19sChIJaf7rLuCi2F8Ri2FTEiRimcQ"
+    },
+    "wanggok-village": {
+      "score": 4.1,
+      "count": 1355,
+      "source": "https://www.google.com/maps/place/Goseong+Wanggok+Village/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8eccb777df81b:0x1ce87dfcd1ce6c53!16s%2Fg%2F11b6spdnbk"
+    },
+    "surfyy-beach": {
+      "score": 4.3,
+      "count": 4423,
+      "source": "https://www.google.com/maps/place/Yangyang+Surfyy+Beach/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8ab524ed887a5:0x90545380908be4d4!16s%2Fg%2F11dfld9dp2"
+    },
+    "sokcho-fishery-market": {
+      "score": 4,
+      "count": 26476,
+      "source": "https://www.google.com/maps/place/Sokcho+Tourist+%26+Fishery+Market/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bc713cf496db:0x8903e7c6a20c7a0!16s%2Fg%2F1thxw1d0"
+    },
+    "hajodae": {
+      "score": 4.5,
+      "count": 3528,
+      "source": "https://www.google.com/maps/place/Hajodae/data=!4m5!3m4!1s0x5fdf54a3748fe133:0xa437d17cf824fe51!16s%2Fg%2F11c1q9bxls!19sChIJM-GPdKNU318RUf4k-HzRN6Q"
+    },
+    "gonghyeonjin-beach": {
+      "score": 3.8,
+      "count": 6,
+      "source": "https://www.google.com/maps/place/%EA%B3%B5%ED%98%84%EC%A7%841%EB%A6%AC%ED%95%B4%EB%B3%80/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8ece24be00a11:0xeb52b160a6b71650!16s%2Fg%2F1tfrglw_"
+    },
+    "ingu-beach": {
+      "score": 4,
+      "count": 82,
+      "source": "https://www.google.com/maps/place/%EC%9D%B8%EA%B5%AC%ED%95%B4%EB%B3%80/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fdf5676467d7c41:0x7b84bba5283b70be!16s%2Fg%2F119vml8v5"
+    },
+    "ayajin-beach": {
+      "score": 4.4,
+      "count": 199,
+      "source": "https://www.google.com/maps/place/%EC%95%84%EC%95%BC%EC%A7%84%ED%95%B4%EB%B3%80/data=!4m5!3m4!1s0x5fd8959c7776f5bb:0x63a47bc2e7f90eb1!16s%2Fg%2F119x542sj!19sChIJu_V2d5yV2F8RsQ7558J7pGM"
+    },
+    "osan-ri-prehistory-museum": {
+      "score": 4.3,
+      "count": 1073,
+      "source": "https://www.google.com/maps/place/Osan-ri+Prehistory+Museum/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8ae85639a1afd:0xfb257692af17ec3d!16s%2Fg%2F11b6j86pcs"
+    },
+    "naksan-beach": {
+      "score": 4.3,
+      "count": 3516,
+      "source": "https://www.google.com/maps/place/Naksan+Beach/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8afbc0791b67d:0x6e88fb0ff1ddbf5b!16s%2Fg%2F1216fs21"
+    },
+    "namae-port": {
+      "score": 4.2,
+      "count": 87,
+      "source": "https://www.google.com/maps/place/%EB%82%A8%EC%95%A0%ED%95%AD/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fdf562d55c9605f:0xc78bc03abec282d5!16s%2Fg%2F122j3pqg"
+    },
+    "oeongchi-coastal-trail": {
+      "score": 4.4,
+      "count": 3060,
+      "source": "https://www.google.com/maps/place/Oeongchi+Bada+Hyangiro+Trail/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8bb044dd1482f:0xdf5b2f353cb213b0!16s%2Fg%2F11hd6xbqfn"
+    },
+    "hwajinpo-beach": {
+      "score": 4.3,
+      "count": 420,
+      "source": "https://www.google.com/maps/place/Hwajinpo+Beach/data=!4m5!3m4!1s0x5fd8f135b04efce7:0xbf39a2d544e84a02!16s%2Fg%2F11g8w8pphr!19sChIJ5_xOsDXx2F8RAkroRNWiOb8"
+    },
+    "naksansa-temple": {
+      "score": 4.5,
+      "count": 10724,
+      "source": "https://www.google.com/maps/place/Naksansa+Temple/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8af935863c9cd:0xc8de53d4a61f8984!16s%2Fm%2F04y7qny"
+    },
+    "abai-village": {
+      "score": 3.8,
+      "count": 2930,
+      "source": "https://www.google.com/maps/place/Abai+Village/data=!4m5!3m4!1s0x5fd8bc740721ed4b:0xe6210aec851a1a86!16s%2Fg%2F1hf2v40pb!19sChIJS-0hB3S82F8RhhoahewKIeY"
+    },
+    "seorak-beach": {
+      "score": 4.2,
+      "count": 1343,
+      "source": "https://www.google.com/maps/place/Seorak+Beach/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8afeb42517a91:0x9e430b131128c43e!16s%2Fg%2F1tp8zwtb"
+    },
+    "seoraksan-cable-car": {
+      "score": 4.3,
+      "count": 11813,
+      "source": "https://www.google.com/maps/place/Seoraksan+Cable+Car/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8a31e7cdeaa53:0xeb1dbe0daf1ffc86!16s%2Fg%2F1tfj_prx"
+    },
+    "hwajinpo-lake": {
+      "score": 4.5,
+      "count": 63,
+      "source": "https://www.google.com/maps/place/%ED%99%94%EC%A7%84%ED%8F%AC%ED%98%B8/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8f6e6e2efc197:0x510695ff0f990bd2!16s%2Fg%2F12345srt"
+    },
+    "songjiho-observatory": {
+      "score": 4.1,
+      "count": 18,
+      "source": "https://www.google.com/maps/place/%EC%86%A1%EC%A7%80%ED%98%B8%EA%B4%80%EB%A7%9D%ED%83%80%EC%9B%8C/data=!4m5!3m4!1s0x5fd8ed006f872165:0x665b0b06cf60b368!16s%2Fg%2F11vssx1d3c!19sChIJZSGHbwDt2F8RaLNgzwYLW2Y"
+    },
+    "geonbongsa-temple": {
+      "score": 4.6,
+      "count": 676,
+      "source": "https://www.google.com/maps/place/%EB%8C%80%ED%95%9C%EB%B6%88%EA%B5%90%EC%A1%B0%EA%B3%84%EC%A2%85+%EA%B1%B4%EB%B4%89%EC%82%AC/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd8f3677d1a2185:0x7ada0e0b7e3617df!16s%2Fm%2F0h3rkdj"
+    },
+    "namdaecheon-salmon-park": {
+      "score": 4.3,
+      "count": 68,
+      "source": "https://www.google.com/maps/place/Namdaecheon+Salmon+Ecological+Park/data=!4m5!3m4!1s0x5fd8af82531f0a17:0x7b765908de99f2b9!16s%2Fg%2F11lbsyflzn!19sChIJFwofU4Kv2F8RufKZ3ghZdns"
+    },
+    "jukdo-pavilion-trail": {
+      "score": 4.5,
+      "count": 35,
+      "source": "https://www.google.com/maps/place/%EC%A3%BD%EB%8F%84%EC%A0%95/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fdf5677fdfe3fd7:0xeb8657880ba1d550!16s%2Fg%2F119v2lfdj"
+    },
+    "sottongnyeong-village": {
+      "score": 4.2,
+      "count": 166,
+      "source": "https://www.google.com/maps/place/%EC%86%8C%EB%98%A5%EB%A0%B9%EB%86%8D%EC%B4%8C%EC%B2%B4%ED%97%98%ED%9C%B4%EC%96%91%EB%A7%88%EC%9D%84/data=!3m2!1e3!4b1!4m4!3m3!1s0x5fd88d8ca58d8889:0x170d5cb49f472ffb!16s%2Fg%2F1wbf_7d2"
+    }
+  }
+}
