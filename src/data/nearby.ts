@@ -33,7 +33,8 @@ export const places = raw.trim().split('\n').map((line) => {
   const area = region as Region;
   const town = regions[area][0];
   const address = `강원특별자치도 ${town} ${street}`;
-  const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${ko} ${town} 강원특별자치도`);
+  const mapName = slug === 'sottongnyeong-village' ? '소똥령농촌체험휴양마을' : ko;
+  const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${mapName} ${address}`);
   const photoSource = (photoSources as Record<string, string>)[slug];
   return {
     slug, names: [ko, en, zh, ja], area, address, map, kind: kind as Kind, fee, operator, hours, intro, routes: routes.get(slug)!,

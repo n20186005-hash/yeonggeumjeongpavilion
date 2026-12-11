@@ -1,5 +1,6 @@
 ---
 import { areas, places, regions, languageIndex, pathFor, type Lang } from '../data/nearby';
+import { guideFor } from '../data/nearby-guides';
 import { copy } from '../data/nearby-copy';
 
 interface Props {
@@ -9,6 +10,12 @@ interface Props {
 const { lang, preview = false } = Astro.props;
 const { label } = copy(lang);
 const index = languageIndex[lang];
+function listFor(area: typeof areas[number]) {
+  const local = places.filter((place) => place.area === area);
+  if (!preview) return local;
+  const featured = local.filter((place) => guideFor(place.slug, lang));
+  return local.filter((place, i) => i < 2 || featured.includes(place));
+}
 ---
 <section id="nearby" class="section-padding" style="background: var(--bg-secondary);">
   <div class="max-w-6xl mx-auto px-4">
@@ -22,7 +29,7 @@ const index = languageIndex[lang];
           ? <h3 class="font-display text-xl mb-3">{regions[area][index]}</h3>
           : <h2 class="font-display text-xl mb-3">{regions[area][index]}</h2>}
         <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {places.filter((place) => place.area === area).slice(0, preview ? 2 : undefined).map((place) => (
+          {listFor(area).map((place) => (
             <li class="rounded-xl border p-4" style="border-color: var(--border-color); background: var(--card-bg);">
               <a class="font-semibold underline underline-offset-4" href={pathFor(lang, place.slug)}>{place.names[index]}</a>
               {!preview && <p class="mt-2 text-sm leading-relaxed">{place.intro[index]}</p>}

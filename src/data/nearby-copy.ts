@@ -22,6 +22,8 @@ const labels = {
   reviewCount: ['리뷰', 'reviews', '条评价', '件の口コミ'],
   ratingChecked: ['확인일', 'Checked on', '查询日期', '確認日'],
   managementSource: ['관리 출처', 'Management source', '管理方来源', '管理の出典'],
+  highlights: ['역사와 볼거리', 'History and highlights', '历史与看点', '歴史と見どころ'],
+  directions: ['주소와 지도', 'Address and map', '地址与地图', '住所と地図'],
   reviews: ['여행자 평가', 'Visitor reviews', '游客评价', '旅行者の口コミ'],
   reviewLink: ['Google 지도에서 평점과 리뷰 보기', 'See ratings and reviews on Google Maps', '在 Google 地图查看本景点评分与评价', 'Google マップで評価と口コミを見る'],
   map: ['Google 지도에서 위치 보기', 'Find this place on Google Maps', '在 Google 地图查看景点位置', 'Google マップで場所を確認'],
