@@ -35,6 +35,7 @@ const labels = {
 } as const;
 
 const operators: Record<string, string[]> = {
+  E: ['건봉사 (사찰 경내)', 'Geonbongsa (temple grounds)', '乾凤寺（寺院范围）', '乾鳳寺（境内）'],
   L: ['동해지방해양수산청', 'Donghae Regional Office of Oceans and Fisheries', '东海地方海洋水产厅', '東海地方海洋水産庁'],
   S: ['속초시', 'Sokcho City', '束草市政府', '束草市'],
   G: ['고성군 (해수욕장 운영)', 'Goseong County (beach operations)', '高城郡（海水浴场运营）', '高城郡（海水浴場の運営）'],

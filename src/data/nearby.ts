@@ -15,6 +15,10 @@ export type Kind = 'v' | 'm' | 'b' | 'w' | 'p' | 'c' | 'h' | 't' | 'r';
 export const areas = Object.keys(regions) as Region[];
 
 const namedSources: Record<string, string> = {
+  'songjiho-observatory': 'https://access.visitkorea.or.kr/ms/detail.do?cotId=c1a081a3-74d6-4d53-bccd-1f43597cd66e',
+  'geonbongsa-temple': 'https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaAsno=0005690000000&ccbaCpno=1333205690000&ccbaCtcd=32&ccbaKdcd=13&pageNo=1_1_1_0',
+  'namdaecheon-salmon-park': 'https://tour.yangyang.go.kr/pub/yy10view.do?mode=v&seq=15',
+  'sottongnyeong-village': 'https://ontrip.kr/travel-guides/details/128412',
   'osan-ri-prehistory-museum': 'https://yangyang.go.kr/gw/osm',
   'sokcho-lighthouse': 'https://www.gangwon.to/gwtour/only/attraction?articleSeq=310',
 };

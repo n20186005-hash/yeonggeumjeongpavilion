@@ -29,3 +29,9 @@ naksansa-temple|사찰 입구 → 전각 → 해수관음상|Temple entrance →
 abai-village|청호동 골목 → 물길 → 갯배 선착장|Cheongho-dong lanes → waterfront → Gaetbae landing|青湖洞街巷 → 水道岸边 → 手拉渡船码头|青湖洞の路地 → 水路沿い → ケッペの船着き場
 seorak-beach|뒷나루길 → 해수욕장 입구 → 모래사장|Dwinnaru road → beach entrance → sandy shore|后渡口路 → 海水浴场入口 → 沙滩|ティンナルの道 → 海水浴場入口 → 砂浜
 seoraksan-cable-car|소공원 하부역 → 곤돌라 → 상부역|Lower station at Sogongwon → gondola → upper station|小公园下站 → 缆车车厢 → 上站|小公園の下部駅 → ゴンドラ → 上部駅
+hwajinpo-lake|화포리 호숫가 → 갈대 관찰 지점 → 출발점|Hwapo-ri lakeside → reed-bed viewpoint → return to the start|花浦里湖边 → 芦苇观景处 → 返回起点|花浦里の湖畔 → ヨシ原の観察地点 → 出発地点
+songjiho-observatory|동해대로 타워 입구 → 전시 공간 → 호수 전망층|Tower entrance off Donghae-daero → exhibit area → lake viewing floor|东海大路入口 → 展区 → 湖景观景层|東海大路側の入口 → 展示スペース → 湖の展望階
+geonbongsa-temple|건봉사 입구 → 능파교 → 사찰 전각|Geonbongsa entrance → Neungpagyo Bridge → temple halls|乾凤寺入口 → 凌波桥 → 寺院殿阁|乾鳳寺入口 → 凌波橋 → 伽藍
+namdaecheon-salmon-park|조산리 입구 → 하류 데크 → 강변 전망대|Josan-ri entrance → lower-river boardwalk → riverside lookout|造山里入口 → 下游木栈道 → 河畔观景台|造山里の入口 → 下流のデッキ → 川辺の展望台
+jukdo-pavilion-trail|인구리 등산로 입구 → 대숲길 → 죽도정 → 전망대|Ingu-ri trail entrance → bamboo path → Jukdojeong → lookout|仁邱里步道入口 → 竹林步道 → 竹岛亭 → 展望台|仁邱里の登り口 → 竹林の道 → 竹島亭 → 展望台
+sottongnyeong-village|마을 안내판 → 공개 마을길 → 북천 쪽|Village map → public lanes → toward Bukcheon|村口导览图 → 公共村路 → 北川方向|集落案内図 → 公開の集落道 → 北川方面

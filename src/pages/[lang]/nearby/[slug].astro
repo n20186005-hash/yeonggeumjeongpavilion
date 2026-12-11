@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { places, pathFor, languageIndex, regions } from '../../../data/nearby';
+import { placeNote } from '../../../data/nearby-notes';
 import { copy } from '../../../data/nearby-copy';
 import { languagesList } from '../../../i18n/ui';
 
@@ -21,7 +22,18 @@ const area = regions[place.area][index];
 const [advice, photoTip] = tips(place.kind);
 const manager = operator(place.operator);
 const fee = place.fee === '0' ? label('free') : place.fee ? `${label('adult')} ₩${Number(place.fee).toLocaleString(lang)}` : undefined;
-const related = places.filter((item) => item.area === place.area && item.slug !== place.slug).slice(0, 4);
+const connections = [
+  ['hwajinpo-lake', 'hwajinpo-beach', 'geonbongsa-temple'],
+  ['songjiho-observatory', 'songjiho-beach', 'wanggok-village', 'sottongnyeong-village'],
+  ['namdaecheon-salmon-park', 'naksan-beach', 'naksansa-temple'],
+  ['jukdo-pavilion-trail', 'ingu-beach', 'namae-port'],
+];
+const linked = connections.find((group) => group.includes(place.slug)) ?? [];
+const related = places
+  .filter((item) => item.area === place.area && item.slug !== place.slug)
+  .sort((first, second) => Number(linked.includes(second.slug)) - Number(linked.includes(first.slug)))
+  .slice(0, 4);
+const note = placeNote(place.slug, lang);
 const site = Astro.site!;
 const image = place.photo ? new URL(place.photo, site).href : undefined;
 const attraction = {
@@ -68,6 +80,7 @@ const breadcrumb = {
         <h2>{label('about')} · {name}</h2>
         {manager && <p><strong>{label('operator')}</strong> · {manager}</p>}
         <p>{description}</p>
+        {note && <p>{note}</p>}
       </section>
       <section>
         <h2>{label('facts')}</h2>
