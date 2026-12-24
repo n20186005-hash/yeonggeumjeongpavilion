@@ -21,7 +21,7 @@
     "toggleTheme": "Toggle theme"
   },
   "nonprofitBanner": {
-    "text": "This is an independent, non-profit guide compiled by travel enthusiasts to provide the most objective information about visiting Yeonggeumjeong. It is free, and we are affiliated with no organization."
+    "text": "This is an independent guide compiled by travel enthusiasts to provide the most objective information about visiting Yeonggeumjeong. It is free, and we are affiliated with no organization."
   },
   "mission": {
     "title": "Our Mission",
@@ -487,7 +487,7 @@
   },
   "footer": {
     "siteName": "Yeonggeumjeong",
-    "rights": "© 2026 Yeonggeumjeong Guide — an independent non-profit attraction information project. All rights reserved.",
+    "rights": "© 2026 Yeonggeumjeong Guide — an independent attraction information project. All rights reserved.",
     "mission": {
       "title": "Our Mission",
       "text": "So that every traveler who visits Sokcho does not miss the stunning sunrise over the East Sea, we have gathered scattered official information into this guide — purely to give you the most authentic viewing and cultural experience."
@@ -506,7 +506,7 @@
       { "name": "Yeonggeumjeong Official Website", "url": "http://yeonggeumjeong.co.kr/" },
       { "name": "Korea Accessible Tourism — Yeonggeumjeong", "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=9244b652-0ad9-4648-9fc4-4a1598dbe129" }
     ],
-    "disclaimer": "This website is an independent non-profit visitor information project. We are affiliated with no government agency or official organization."
+    "disclaimer": "This website is an independent visitor information project. We are affiliated with no government agency or official organization."
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -540,7 +540,7 @@
       },
       {
         "heading": "2. Use of Service",
-        "content": "This website is an independent non-profit visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
+        "content": "This website is an independent visitor information project. The information provided is for general informational purposes only. You agree to use the site responsibly and lawfully."
       },
       {
         "heading": "3. Intellectual Property",
