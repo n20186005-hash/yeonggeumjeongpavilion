@@ -3,7 +3,7 @@ import { places } from '../data/nearby';
 import { buildAlternates, languagesList } from '../i18n/ui';
 
 export const GET: APIRoute = () => {
-  const paths = ['', 'privacy-policy', 'terms-of-service', 'cookie-settings', 'nearby',
+  const paths = ['', 'privacy-policy', 'terms-of-service', 'cookie-settings', 'nearby', 'sokcho-travel-map',
     ...places.map(({ slug }) => `nearby/${slug}`)];
   const entries = paths.flatMap((path) => {
     const alternates = buildAlternates(path);

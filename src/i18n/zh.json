@@ -510,7 +510,7 @@
   },
   "privacy": {
     "title": "隐私政策",
-    "lastUpdated": "最后更新：2026 年 6 月",
+    "lastUpdated": "最后更新：2026 年 12 月",
     "sections": [
       {
         "heading": "1. 信息收集",
@@ -518,11 +518,11 @@
       },
       {
         "heading": "2. 信息使用",
-        "content": "我们收集的信息仅用于提供、维护和改进我们的服务，并与您沟通。我们不会出于营销目的将您的个人信息出售或分享给第三方。"
+        "content": "我们使用咨询信息回复您的问题，并根据访问统计改进指南。通过标明的 Viator 链接预订，本站可能获得佣金。Viator 按其隐私政策处理预订。"
       },
       {
         "heading": "3. Cookie 与追踪",
-        "content": "我们使用 Cookie 及类似的追踪技术来记录网站上的活动并保存某些信息。您可以指示浏览器拒绝所有 Cookie，或在发送 Cookie 时发出提醒。"
+        "content": "束草旅行地图页不加载 Google Analytics。其他页面（包括本说明页）默认加载该服务。Google 可能接收设备及页面信息，并使用 Cookie 统计访问情况。 可在浏览器隐私设置中阻止 Cookie，或清除此域名的网站数据。清除网站数据也会重置本地存储中的明暗主题。仅阻止 Cookie 仍可能发出网络请求。"
       },
       {
         "heading": "4. 数据安全",
@@ -553,23 +553,16 @@
     ]
   },
   "cookieSettings": {
-    "title": "Cookie 设置",
-    "description": "管理您的 Cookie 偏好。",
-    "essential": {
-      "title": "严格必要的 Cookie",
-      "description": "网站基本功能所需。",
-      "badge": "始终活跃"
-    },
-    "analytics": {
-      "title": "分析 Cookie",
-      "description": "帮助我们了解访客如何与网站互动。"
-    },
-    "marketing": {
-      "title": "营销 Cookie",
-      "description": "用于跨网站追踪访客。"
-    },
-    "save": "保存偏好",
-    "saved": "偏好已保存！"
+    "title": "浏览器与 Cookie 设置说明",
+    "description": "本页仅说明如何管理设置，不保存偏好，也不控制追踪开关。",
+    "storage": "浏览器存储",
+    "how": "可在浏览器隐私设置中阻止 Cookie，或清除此域名的网站数据。清除网站数据也会重置本地存储中的明暗主题。仅阻止 Cookie 仍可能发出网络请求。",
+    "google": "Google Analytics",
+    "ga": "束草旅行地图页不加载 Google Analytics。其他页面（包括本说明页）默认加载该服务。Google 可能接收设备及页面信息，并使用 Cookie 统计访问情况。",
+    "vi": "Viator 预订链接",
+    "disclosure": "打开 Viator 预订链接时，浏览器会向 Viator 发送推广来源标识。Viator 可能处理您的 IP 地址、浏览器信息和访问来源，并使用 Cookie 识别预订归属。",
+    "settings": "如需修改偏好，请在 Viator 页脚打开“Cookie Consent”。其他外部平台的设置请在各平台管理。",
+    "label": "Viator 隐私与 Cookie 声明"
   },
   "faq": {
     "title": "常见问题",

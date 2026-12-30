@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { languagesList, getI18n } from '../../i18n/ui';
+import { places, languageIndex, pathFor } from '../../data/nearby';
+import guide from '../../data/sokcho-map.json';
+
+export function getStaticPaths() {
+  return languagesList.map(lang => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+const t = guide[lang];
+const c = getI18n(Astro.url).messages.cookieSettings;
+const trip = 'https://www.viator.com/en-MY/tours/Sokcho/Seoraksan-Tour/d50464-34797P3?pid=P00339361&mcid=42383&medium=link&campaign=yeonggeumjeongpavilion-com';
+const index = languageIndex[lang];
+const minute = { ko: '분', en: ' min', ja: '分', zh: '分钟' }[lang];
+const lines = [
+  ['#a33827', 'chilsung-boatyard sokcho-fishery-market abai-village', '35–45 40–60 30–45', '217,240 255,195 302,230'],
+  ['#19674e', 'sinheungsa-temple ulsanbawi-rock seoraksan-cable-car', '15–25 10–20 60–90', '91,344 39,286 110,396'],
+  ['#175999', 'sokcho-beach oeongchi-coastal-trail daepo-port', '20–30 40–60 45–60', '319,309 332,368 310,426'],
+  ['#783d94', 'sokcho-museum cheongchoho-lake sokcho-expo-tower', '60–90 25–40 20–30', '115,205 195,293 248,316'],
+  ['#87530a', 'songjiho-beach songjiho-observatory wanggok-village', '20–30 25–40 45–60', '261,126 223,79 142,53'],
+].map(([color, slugs, times, points], i) => ({
+  ...t.routes[i], color, points, id: String.fromCharCode(65+i),
+  stops: slugs.split(' ').map((slug, j) => ({
+    place: places.find(p => p.slug === slug)!,
+    duration: times.split(' ')[j] + minute,
+    note: t.routes[i].notes[j], xy: points.split(' ')[j]
+  }))
+}));
+const resources = [
+  'https://www.sokcho.go.kr/sc/fields/traffic/transport/city_bus',
+  'https://www.sokcho.go.kr/ct/tour/attraction/experience?contentSeq=118',
+  'https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120400&vcursId=120400V003',
+  'https://english.visitkorea.or.kr/svc/faq/faqMainView.do?menuSn=404&pstSn=94'
+];
+---
+<BaseLayout title={t.title} description={t.description} path="sokcho-travel-map">
+  <article class="section-padding mx-auto max-w-5xl px-4">
+    <a href={pathFor(lang)}>{t.links[5]}</a>
+    <h1 class="font-display text-4xl font-semibold my-5">{t.h1}</h1>
+    <p>{t.intro}</p>
+    <div class="grid md:grid-cols-2 gap-6 items-center my-8">
+      <figure>
+        <svg viewBox="0 0 400 470" role="img" aria-label={t.key} width="100%">
+          <rect width="400" height="470" fill="#d8eef1"/>
+          <path fill="#fcf4df" stroke="#7da9a4" stroke-width="2" d="M0 0H240Q236 59 265 88T292 170L315 208L297 220L321 272L317 317L346 361L319 397L335 470H0Z"/>
+          <path fill="#d8eef1" d="M167 92Q196 55 215 105T185 124Z M209 260Q228 229 259 249L306 221L280 279Q214 317 209 260"/>
+          <path fill="#c3d7b9" d="M0 315L45 270L67 315L95 291L165 411L0 451Z"/>
+          <path fill="none" stroke="#fff" stroke-width="3" d="M325 98q10 -7 20 0t20 0M328 110q10 -7 20 0t20 0"/>
+          <text x="355" y="155" fill="#235576" text-anchor="middle" font-size="15">{t.sea}</text>
+          <path d="M34 18l-9 28 9-6 9 6Z" fill="#264335"/>
+          <text x="34" y="64" text-anchor="middle" fill="#264335">N</text>
+          {lines.map(line => (
+            <g>
+              <polyline points={line.points} stroke={line.color} fill="none" stroke-dasharray="6 6" stroke-width="4"/>
+              {line.stops.map(({xy,place},j) => (
+                <g transform={`translate(${xy})`}>
+                  <title>{place.names[index]}</title>
+                  <circle r="18" fill={line.color} stroke="white" stroke-width="2"/>
+                  <text y="5" fill="white" text-anchor="middle" font-weight="bold" font-size="15">{line.id}{j+1}</text>
+                </g>
+              ))}
+            </g>
+          ))}
+        </svg>
+        <figcaption class="text-sm mt-2">{t.key}</figcaption>
+      </figure>
+      <div>
+        {lines.map(line => <a class="block py-3" href={'#'+line.id}><span style={{background:line.color}}>{line.id}</span>{line.name} · {line.total}</a>)}
+        <p class="mt-4">{t.how}</p>
+      </div>
+    </div>
+    {lines.map(line => (
+      <section id={line.id}>
+        <h2><span style={{background:line.color}}>{line.id}</span>{line.name} · {line.total}</h2>
+        <p>{line.tip}</p>
+        <ol>
+          {line.stops.map(({place,duration,note},j) => (
+            <li class="my-5">
+              <h3><span style={{background:line.color}}>{line.id}{j+1}</span><a href={pathFor(lang,place.slug)}>{place.names[index]}</a> · <strong>{duration}</strong></h3>
+              <p>{note} <a class="text-sm" href={place.source}>{t.links[4]} ↗</a></p>
+            </li>
+          ))}
+        </ol>
+        {line.id === 'B' && (
+          <aside class="my-6 rounded-xl border p-4">
+            <p>{t.tour[0]}</p>
+            <a class="trip" href={trip} rel="sponsored">{t.tour[1]} ↗</a>
+            <p class="text-sm">{t.tour[2]} {c.disclosure} <a href="https://www.viator.com/support/privacyPolicy">{c.label} ↗</a> · <a href={`/${lang}/privacy-policy/`}>{t.tour[3]}</a></p>
+          </aside>
+        )}
+      </section>
+    ))}
+    <section>
+      <h2>{t.tips}</h2>
+      <p>{t.packing}</p>
+      <div class="flex flex-wrap gap-4 my-4">{resources.map((url,i) => <a href={url}>{t.links[i]} ↗</a>)}</div>
+      <h2>{t.faq}</h2>
+      {t.questions.map(([q,a]) => <details class="py-3"><summary class="cursor-pointer font-semibold">{q}</summary><p>{a}</p></details>)}
+    </section>
+  </article>
+</BaseLayout>
+<style>
+  article {line-height:1.8; overflow-wrap:anywhere}
+  section {scroll-margin-top:7rem; border-top:1px solid var(--border-color); padding-block:1rem}
+  h2 {font-size:1.45rem; font-weight:650; margin-block:1rem}
+  span {display:inline-block; text-align:center; color:white; min-width:2.3rem; border-radius:1rem; font-size:1rem; margin-right:.5rem}
+  a {text-decoration:underline; text-underline-offset:.2em}
+  a:focus-visible, summary:focus-visible {outline:3px solid currentColor; outline-offset:3px}
+  a.trip {display:flex; align-items:center; justify-content:center; width:100%; min-height:64px; padding:.8rem; margin:.7rem 0; border-radius:.75rem; text-align:center; background:#063e45; color:white; font-weight:700; border:2px solid #7bd9cf}
+  a.trip:focus-visible {outline-color:#e6841b}
+</style>

@@ -1,0 +1,386 @@
+{
+  "ko": {
+    "title": "속초 여행 지도 | 바닷가에서 설악산까지 다섯 코스",
+    "description": "속초와 고성의 명소 15곳을 잇는 다섯 코스에서 이동 시간과 관람 시간을 비교하고 당일 운영 정보를 확인하세요.",
+    "h1": "지도로 고르는 속초 여행 다섯 코스",
+    "intro": "점심 전에는 해안을 걷고, 항구의 역사가 궁금하면 조선소에서 갯배까지 따라가 보세요. 아이와는 호숫가가 좋습니다. 설악산에 하루를 쓰고 고성 마을 나들이는 다른 날 아침으로 잡으세요.",
+    "key": "북쪽이 위인 약도 · 번호는 아래 목록과 같으며 실제 축척과 다릅니다",
+    "sea": "동해",
+    "how": "전체 시간은 평상시 속초 시내 왕복과 휴식을 포함한 예상치입니다. 굵은 시간은 각 장소에 머무는 시간입니다. 출발 전 운영 안내와 현장 통제를 확인하세요.",
+    "routes": [
+      {
+        "name": "인문 · 조선소에서 갯배까지",
+        "total": "3–4시간",
+        "tip": "항구의 옛 모습을 찾아가는 길입니다. 작업장이 문을 연 뒤 출발하고 점심 전에 갯배 운항을 확인하세요. 결항 시 택시로 다리를 건너세요.",
+        "notes": [
+          "오전 늦게 시내에서 택시로 5–15분. 배를 내리던 자리를 찾아보세요. 전시 관람 여부는 입구에서 확인하고 음료는 따로 주문합니다.",
+          "정오 무렵 도보 15–25분. 자유롭게 시장을 둘러보고 배를 타기 전에 간식을 사세요.",
+          "도보와 유료 갯배 대기를 합쳐 15–30분을 잡으세요. 점심 뒤 무료로 골목을 걷되 주민 통행을 배려하세요."
+        ]
+      },
+      {
+        "name": "생태 · 숲길과 화강암 능선",
+        "total": "8–10시간",
+        "tip": "산행에 익숙한 분께 권합니다. 탐방로 통제부터 확인하세요. 7번 또는 7-1번 버스는 대기 포함 편도 40–70분을 잡고 하산이 늦으면 케이블카는 생략하세요.",
+        "notes": [
+          "이른 아침 소공원에서 걸어서 15–25분. 경내 관람은 무료이며 기도 중에는 조용히 지나세요.",
+          "오전 중 흔들바위를 거쳐 95–120분 올라갑니다. 마지막 1km는 계단이 가파르니 미끄러우면 돌아서세요.",
+          "오던 길로 100–140분 내려와 하부 승강장으로 갑니다. 오후 운행을 확인한 뒤 권금성 방면 왕복표를 사세요."
+        ]
+      },
+      {
+        "name": "해안 · 백사장에서 포구까지",
+        "total": "3–4시간",
+        "tip": "걷기 좋아하는 분을 위한 1.74km 바다향기로는 속초해수욕장에서 시작합니다. 곶으로 가기 전 통제 여부를 보고 폐쇄 시 택시로 대포항에 바로 가세요.",
+        "notes": [
+          "아침에 시내에서 택시로 10–20분. 중앙 입구에서 남쪽으로 무료 해변을 걸으세요.",
+          "걸어서 0–5분이면 산책로에 이어집니다. 오전에 개방된 무료 구간을 따라 외옹치항으로 가세요.",
+          "점심 무렵 택시로 5–15분. 항구의 개방 구역을 걷고 해산물은 주문 전에 가격부터 물어보세요."
+        ]
+      },
+      {
+        "name": "가족 · 호숫가와 전망대",
+        "total": "4–5시간",
+        "tip": "짧게 끊어 걷기 좋은 코스입니다. 박물관 휴관일부터 확인하세요. 호숫가에서 아이가 고른 건물을 전망대에서 다시 찾아보세요.",
+        "notes": [
+          "오전에 시내에서 택시로 15–25분. 매표소에서 어린이 요금을 확인하고 옛 골목을 재현한 전시를 찾아보세요.",
+          "점심 뒤 엑스포공원 쪽까지 택시로 15–25분. 무료 호숫길을 짧게 돌아보세요.",
+          "공원 안에서 걸어서 5–15분. 오후 시야와 입장료를 살핀 뒤 올라가세요."
+        ]
+      },
+      {
+        "name": "시골길 · 송지호 너머 마을로",
+        "total": "4–6시간",
+        "tip": "자가용 여행에 알맞습니다. 속초와 고성 송지호 일대는 편도 30–50분을 잡으세요. 택시라면 출발 전에 돌아올 차편도 정하세요.",
+        "notes": [
+          "아침 식사 후 차로 북쪽 무료 해변에 갑니다. 내륙으로 이어지는 석호 방향 갈림길을 눈여겨보세요.",
+          "오전 늦게 차로 5–10분. 입장 조건을 확인하고 위에서 석호의 윤곽을 따라가 보세요.",
+          "점심 전 차로 10–20분 내륙으로 이동합니다. 돌담길은 무료입니다. 체험은 미리 문의하고 개인 마당에는 들어가지 마세요."
+        ]
+      }
+    ],
+    "tips": "여행 준비",
+    "packing": "한국어 주소와 보험 증서, 승차권을 오프라인으로 저장하세요. 해외에서 온다면 국적에 따른 여권과 비자 요건을 확인하세요. 교통카드와 결제 카드, 소액 현금, 220V용 두 핀 어댑터를 챙기세요. 경찰 112 · 화재 및 구급 119.",
+    "links": [
+      "시내버스",
+      "갯배",
+      "국립공원 탐방로",
+      "긴급 연락처",
+      "장소 정보",
+      "주변 명소 전체"
+    ],
+    "faq": "자주 묻는 질문",
+    "questions": [
+      [
+        "두 시간밖에 없다면요?",
+        "속초해수욕장 구간만 걷고 되돌아오세요. 항구 점심은 다음으로 미루세요."
+      ],
+      [
+        "차 없이도 갈 수 있나요?",
+        "시장과 갯배 코스가 편합니다. 산에 갈 때는 탑승 정류장과 돌아오는 막차를 먼저 확인하세요."
+      ],
+      [
+        "설악산은 언제 붐비나요?",
+        "10월 중순부터 11월 초 단풍철에는 줄이 길어집니다. 평일 일찍 가거나 호수 코스를 택하세요."
+      ],
+      [
+        "케이블카를 타면 울산바위에 가나요?",
+        "도착지는 권금성 방면입니다. 어린아이와는 신흥사와 케이블카만 보고 가파른 산행은 빼세요."
+      ]
+    ],
+    "tour": [
+      "환승을 줄이고 싶다면 속초고속버스터미널 안내소 앞에서 출발해 돌아오는 전용 차량 당일 투어도 있습니다. 설악산 3시간, 낙산해수욕장 30분, 무료로 들어가는 영금정 30분과 속초등대전망대 1시간 일정입니다. 울산바위 등반은 별도로 계획하세요. 케이블카와 식음료는 별도이며 변경과 환불이 불가합니다. 예약 전 공식 기상 및 통제 안내를 확인하세요.",
+      "Viator에서 속초·설악산 전용 차량 투어 보기",
+      "이 링크를 통해 예약하시면 사이트가 수수료를 받을 수 있습니다.",
+      "개인정보 처리방침"
+    ]
+  },
+  "en": {
+    "title": "Sokcho travel map | Five routes from the coast to Seoraksan",
+    "description": "Choose a Sokcho walk, mountain day or Goseong village trip. Compare 15 stops, travel times and where to check access.",
+    "h1": "Sokcho in five routes",
+    "intro": "Start with the time you can spare. Walk the coast before lunch, follow the story of the port, or take children to the lake. Give Seoraksan a full day and keep a separate morning for the villages of Goseong.",
+    "key": "Route sketch · north up · numbers match the lists · not to scale",
+    "sea": "East Sea",
+    "how": "Allowances include breaks and a return to central Sokcho in normal traffic. Each bold time is time at the stop. Check the linked notices and local signs before setting out.",
+    "routes": [
+      {
+        "name": "Culture · From shipyard to ferry",
+        "total": "3–4 h",
+        "tip": "For history lovers. Start late so the old workshop is open. Check ferry service before buying lunch. If it stops, cross by road in a taxi.",
+        "notes": [
+          "Late morning, 5–15 min by taxi from downtown. Look for the slipway. Check exhibition access at the door. Café orders cost extra.",
+          "Walk 15–25 min around noon. Browse freely and buy a snack for the crossing.",
+          "Allow 15–30 min for the walk and paid Gaetbae ferry. Explore the free lanes after lunch and give residents space."
+        ]
+      },
+      {
+        "name": "Ecology · Granite and forest",
+        "total": "8–10 h",
+        "tip": "For strong hikers. Check park closures first. Allow 40–70 min each way including the wait for bus 7 or 7-1. Drop the cable car if the descent runs late.",
+        "notes": [
+          "Start early. Walk 15–25 min from Sogongwon to the free temple grounds. Keep voices low during prayers.",
+          "Continue via Heundeulbawi for 95–120 min before noon. The last kilometre has steep stairs. Turn back if slippery.",
+          "Retrace the trail for 100–140 min to the lower station. Check afternoon departures before paying for a round trip to Gwongeumseong."
+        ]
+      },
+      {
+        "name": "Coast · Sand to fishing port",
+        "total": "3–4 h",
+        "tip": "For walkers. The 1.74 km trail starts on Sokcho Beach. Check the gate before committing to the headland. If closed, take a taxi straight to Daepo.",
+        "notes": [
+          "Take a morning taxi from downtown, 10–20 min. Walk the free shore south from the main entrance.",
+          "Join the path on foot in 0–5 min. Follow the free morning walk to Oeongchi Port only where open.",
+          "Take a taxi for 5–15 min around noon. Walk the public quay and agree on seafood prices before ordering."
+        ]
+      },
+      {
+        "name": "Family · A lake from two heights",
+        "total": "4–5 h",
+        "tip": "For short attention spans. Check museum closing days first. Ask children to spot a landmark by the water and find it again from the tower.",
+        "notes": [
+          "Morning taxi from downtown, 15–25 min. Check child admission at the desk and seek out the recreated streets.",
+          "Taxi 15–25 min to the Expo park side after lunch. Choose a short, free lakeside loop.",
+          "Walk 5–15 min within the park. Check afternoon visibility and ticket prices before going up."
+        ]
+      },
+      {
+        "name": "Countryside · Beyond Songjiho",
+        "total": "4–6 h",
+        "tip": "For drivers. Allow 30–50 min each way between Sokcho and this Goseong cluster. Arrange the return pickup before leaving town if using a taxi.",
+        "notes": [
+          "Drive north after breakfast to the free beach. Look inland for the lagoon turnoff.",
+          "Drive 5–10 min late in the morning. Check entry terms at the desk and trace the lagoon edge from above.",
+          "Drive inland for 10–20 min before lunch. Follow the free stone lanes. Ask ahead for activities and stay out of private yards."
+        ]
+      }
+    ],
+    "tips": "Before you go",
+    "packing": "Save Korean addresses, insurance and tickets offline. Check passport and visa requirements for your nationality. Bring a transit card, payment card, small cash and a two-pin adapter for 220 V. Police 112 · Fire and ambulance 119.",
+    "links": [
+      "City buses",
+      "Gaetbae ferry",
+      "Park trail guide",
+      "Emergency help",
+      "Place information",
+      "All nearby sights"
+    ],
+    "faq": "Common questions",
+    "questions": [
+      [
+        "Only two hours?",
+        "Stay on Sokcho Beach and turn back along the beach section. Skip the port lunch."
+      ],
+      [
+        "Can I go without a car?",
+        "Choose the market and ferry. For the mountain, check which stop serves your bus and the last return before hiking."
+      ],
+      [
+        "When is the mountain busiest?",
+        "Expect autumn queues from mid-October into early November. Start on a weekday or choose the lake."
+      ],
+      [
+        "Does the cable car reach Ulsanbawi?",
+        "It goes to Gwongeumseong. With small children, pair that ride with the temple and leave the steep climb out."
+      ]
+    ],
+    "tour": [
+      "To cut transfers, consider a separate private day trip starting and ending in front of the information center at Sokcho Express Bus Terminal. The itinerary lists Seoraksan (3 h), Naksan Beach (30 min), then two free sights, Yeonggeumjeong (30 min) and Sokcho Lighthouse (1 h). Plan the Ulsanbawi climb separately. Cable car and meals cost extra. No changes or refunds. Check official weather and access notices before booking.",
+      "View the private Sokcho and Seoraksan day trip on Viator",
+      "We may earn a commission if you book through this link.",
+      "Privacy policy"
+    ]
+  },
+  "zh": {
+    "title": "束草旅行地图｜从海岸到雪岳山的五条路线",
+    "description": "比较束草和高城五条路线的15站停留时间与交通方式，选好半日散步或一日登山行程，出发前查看开放信息。",
+    "h1": "一张地图，选五条束草旅行路线",
+    "intro": "只有一个上午，就沿海岸走到渔港。想了解港城往事，顺着造船所走到渡口。带孩子可以去湖边。雪岳山值得留一整天，高城村落另挑一个早晨出发。",
+    "key": "示意图上北下南，编号对应下方清单，非等比例",
+    "sea": "东海",
+    "how": "全程估算含一般路况下往返束草市区和休息的时间。粗体为各站建议停留时间。出发前查阅管理方公告，到场以现场通行标志为准。",
+    "routes": [
+      {
+        "name": "人文线 · 从船台到渡口",
+        "total": "3–4小时",
+        "tip": "适合想了解港城历史的人。等旧船厂开门再出发，午饭前确认人力渡船是否运行。停航时可乘出租车过桥。",
+        "notes": [
+          "近中午从市区乘出租车5–15分钟。找找船只下水的坡道，入口确认展区是否开放，咖啡另付费。",
+          "中午步行15–25分钟。可免费逛市场，上船前买点小吃。",
+          "步行、候船和乘收费渡船共留15–30分钟。午后免费逛巷子，给居民留出通道。"
+        ]
+      },
+      {
+        "name": "生态线 · 林间石阶与花岗岩峰",
+        "total": "8–10小时",
+        "tip": "适合有登山经验的人。先查步道管制。7路或7-1路公交单程含候车预留40–70分钟，下山晚了就跳过缆车。",
+        "notes": [
+          "清早从小公园步行15–25分钟。寺院免费参观，经过礼佛区时轻声慢行。",
+          "上午经摇摆岩继续攀登95–120分钟。最后1公里台阶陡峭，遇到湿滑路面就折返。",
+          "原路下山100–140分钟到缆车下站。确认下午仍有班次再买前往权金城的往返票。"
+        ]
+      },
+      {
+        "name": "滨海线 · 从沙滩走到渔港",
+        "total": "3–4小时",
+        "tip": "适合喜欢散步的人。全长1.74公里的海香路从束草海水浴场起步。进岬角前先看入口，封闭时直接打车去大浦港。",
+        "notes": [
+          "上午从市区打车10–20分钟。从主入口沿免费沙滩向南走。",
+          "步行0–5分钟接上步道。趁上午沿开放的免费路段走向外瓮峙港。",
+          "中午打车5–15分钟。在港口公共区域散步，点海鲜前先问清计价方式。"
+        ]
+      },
+      {
+        "name": "亲子线 · 在湖边和塔顶找地标",
+        "total": "4–5小时",
+        "tip": "适合需要经常休息的小朋友。先查博物馆闭馆日。让孩子在湖边挑栋楼，登塔后再找一次。",
+        "notes": [
+          "上午从市区打车15–25分钟。到售票处确认儿童票价，去找复原的老街。",
+          "午饭后打车15–25分钟到世博公园一侧。选一小段免费湖岸步道。",
+          "公园内步行5–15分钟。下午先看能见度和票价，再决定是否登塔。"
+        ]
+      },
+      {
+        "name": "乡野线 · 潟湖背后的石墙村落",
+        "total": "4–6小时",
+        "tip": "适合自驾。从束草到高城松池湖一带单程预留30–50分钟。若包车或打车，出城前约好回程接送。",
+        "notes": [
+          "早餐后向北开到免费海滩。留意内陆方向通往潟湖的岔口。",
+          "近中午开车5–10分钟。入口确认参观条件，上楼俯瞰潟湖的轮廓。",
+          "午饭前向内陆开10–20分钟。石墙小巷可免费散步，体验活动提前咨询，勿进私人院落。"
+        ]
+      }
+    ],
+    "tips": "行前准备",
+    "packing": "离线保存韩文地址、保险和电子票。按国籍核对护照及签证要求。备交通卡、银行卡、小额现金和220伏双圆脚转换插头。报警拨112，火警和急救拨119。",
+    "links": [
+      "市区公交",
+      "人力渡船",
+      "国家公园步道",
+      "紧急求助",
+      "景点资料",
+      "全部周边景点"
+    ],
+    "faq": "常见问题",
+    "questions": [
+      [
+        "只有两小时怎么安排？",
+        "沿束草海水浴场的沙滩段往返，省去港口午餐。"
+      ],
+      [
+        "不自驾能玩吗？",
+        "市场和渡船最方便。上山前查清公交停靠站与回程末班车。"
+      ],
+      [
+        "雪岳山何时人多？",
+        "10月中旬至11月初红叶季容易排队，选工作日早晨或改走湖边。"
+      ],
+      [
+        "缆车能到蔚山岩吗？",
+        "缆车通往权金城。带幼儿可只去神兴寺和缆车，省去陡峭的登山段。"
+      ]
+    ],
+    "tour": [
+      "想少换车，可另选束草高速巴士站咨询处前集合并原地返回的私人车一日游。行程列出雪岳山3小时、洛山海水浴场30分钟，另有免费参观的灵琴亭30分钟和束草灯塔展望台1小时。攀登蔚山岩需另作安排。缆车、餐饮另付，订单不可退改。预订前请查看官方天气和通行公告。",
+      "在 Viator 查看束草与雪岳山私人车一日游",
+      "通过此链接预订，本站可能获得佣金。",
+      "隐私政策"
+    ]
+  },
+  "ja": {
+    "title": "束草観光マップ｜海岸から雪岳山までの5コース",
+    "description": "束草と高城の15スポットを巡る5コース。移動と滞在の目安を比べ、半日の散歩や日帰り登山を選んで、出発前に開放状況を確認しましょう。",
+    "h1": "地図で選ぶ束草の旅、5つのコース",
+    "intro": "午前中だけなら海辺を歩き、港町の歴史に触れるなら造船所から渡し場へ。子連れには湖畔がおすすめです。雪岳山には丸一日を取り、高城の集落は別の日の朝に訪ねましょう。",
+    "key": "北が上の略図です。番号は下の一覧に対応し、縮尺は一定ではありません",
+    "sea": "東海",
+    "how": "合計は通常の交通状況で束草市街からの往復と休憩を含む目安です。太字は各地での滞在時間です。当日の運営案内と現地の規制を確認してください。",
+    "routes": [
+      {
+        "name": "文化散歩 · 造船所から渡し場へ",
+        "total": "3〜4時間",
+        "tip": "港の歴史に興味のある方へ。工房が開く頃に出発し、昼食前に渡し船の運航を確認。欠航時はタクシーで橋を渡れます。",
+        "notes": [
+          "昼前に市街からタクシーで5〜15分。船を下ろした斜面を探してみましょう。展示の公開状況は入口で確認し、飲み物は別途注文します。",
+          "正午頃に徒歩15〜25分。市場の散策は無料です。乗船前におやつを買っておきましょう。",
+          "徒歩と有料の渡し船ケッペの待ち時間を含めて15〜30分。午後は無料の路地散策を。住民の通行に配慮しましょう。"
+        ]
+      },
+      {
+        "name": "自然観察 · 森と花崗岩の峰",
+        "total": "8〜10時間",
+        "tip": "登山経験者向けです。登山道の規制を先に確認し、7番か7-1番バスで待ち時間込み片道40〜70分を見込みます。下山が遅れたらロープウェイは省きます。",
+        "notes": [
+          "早朝に小公園から徒歩15〜25分。境内の見学は無料です。祈りの場では静かに歩きましょう。",
+          "午前中に揺岩を経てさらに95〜120分登ります。最後の1kmは急な階段が続きます。滑りやすい日は引き返しましょう。",
+          "同じ道を100〜140分下り、山麓駅へ。午後の運行を確認してから権金城方面への往復券を買います。"
+        ]
+      },
+      {
+        "name": "海岸 · 砂浜から漁港へ",
+        "total": "3〜4時間",
+        "tip": "散歩好きの方へ。全長1.74kmの遊歩道は束草海水浴場から始まります。岬の手前で通行規制を確認し、閉鎖中ならタクシーで大浦港へ直行しましょう。",
+        "notes": [
+          "朝、市街からタクシーで10〜20分。中央入口から無料の砂浜を南へ歩きます。",
+          "徒歩0〜5分で遊歩道へ。午前中に無料開放中の区間を外甕峙港へ向かって歩きます。",
+          "昼頃にタクシーで5〜15分。港の一般開放区域を歩き、魚介は注文前に値段を確かめましょう。"
+        ]
+      },
+      {
+        "name": "親子 · 湖畔と展望台で目印探し",
+        "total": "4〜5時間",
+        "tip": "こまめに休みたい家族向けです。博物館の休館日を先に確認。湖畔で子どもが選んだ建物を塔の上からもう一度探します。",
+        "notes": [
+          "午前中に市街からタクシーで15〜25分。窓口で子ども料金を確認し、昔の路地を再現した展示へ。",
+          "昼食後にタクシーで15〜25分、エキスポ公園側へ。無料の湖畔を短く歩きます。",
+          "公園内を徒歩5〜15分。午後の見通しと入場料を確認してから上りましょう。"
+        ]
+      },
+      {
+        "name": "里山 · 潟湖の向こうの石塀の村",
+        "total": "4〜6時間",
+        "tip": "ドライブ向きです。束草から高城の松池湖周辺まで片道30〜50分が目安です。タクシーなら出発前に帰りの迎えも手配しましょう。",
+        "notes": [
+          "朝食後に北へ走り、無料の海辺へ。内陸の潟湖に向かう分岐を覚えておきます。",
+          "昼前に車で5〜10分。受付で見学条件を確認し、上から潟湖の輪郭をたどります。",
+          "昼食前に車で内陸へ10〜20分。石塀の道は無料です。体験は事前に問い合わせ、個人宅の庭には入らないでください。"
+        ]
+      }
+    ],
+    "tips": "旅の準備",
+    "packing": "韓国語の住所、保険証書、電子チケットをオフラインで保存。国籍に応じた旅券と査証の条件を確認し、交通カード、決済カード、少額の現金と220V用の丸形2ピン変換プラグを用意しましょう。警察は112、消防と救急は119です。",
+    "links": [
+      "市内バス",
+      "渡し船",
+      "国立公園の登山道",
+      "緊急連絡先",
+      "施設情報",
+      "周辺スポット一覧"
+    ],
+    "faq": "よくある質問",
+    "questions": [
+      [
+        "2時間だけなら？",
+        "束草海水浴場の砂浜区間で折り返し、漁港の昼食は次回にしましょう。"
+      ],
+      [
+        "車がなくても行けますか？",
+        "市場と渡し船が便利です。登山前には乗車するバス停と帰りの最終便を確認してください。"
+      ],
+      [
+        "雪岳山が混むのはいつ？",
+        "10月中旬から11月上旬の紅葉期は行列ができやすいので、平日の朝か湖畔を選びましょう。"
+      ],
+      [
+        "ロープウェイで蔚山岩に着きますか？",
+        "行き先は権金城方面です。幼児連れなら神興寺とロープウェイを組み合わせ、急な登りは省きましょう。"
+      ]
+    ],
+    "tour": [
+      "乗り換えを減らすなら、束草高速バスターミナル案内所前発着の専用車日帰りツアーもあります。雪岳山3時間、洛山海水浴場30分の後、入場無料の霊琴亭30分と束草灯台展望台1時間を巡ります。蔚山岩登山は別日に計画しましょう。ロープウェイと飲食は別料金で、変更・払い戻しはできません。予約前に公式の気象情報と通行規制をご確認ください。",
+      "Viatorで束草・雪岳山の専用車ツアーを見る",
+      "このリンクから予約すると当サイトに手数料が入る場合があります。",
+      "プライバシーポリシー"
+    ]
+  }
+}

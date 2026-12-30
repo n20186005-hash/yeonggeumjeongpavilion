@@ -8,6 +8,7 @@ export function getStaticPaths() {
 
 const { messages } = getI18n(Astro.url);
 const p = messages.privacy;
+const c = messages.cookieSettings;
 const weatherNotice = {"ko":"이 사이트는 날씨와 일몰 데이터를 자동으로 가져오지 않습니다. 링크를 선택하면 각 기관의 사이트가 열립니다.","en":"This site does not retrieve weather or sunset data automatically. The links open the relevant official websites.","ja":"当サイトは天気・日没データを自動取得しません。リンクを選ぶと各機関のサイトが開きます。","zh":"本网站不会自动获取天气或日落数据。点击链接后会打开相应机构的官方网站。"};
 const forecastPrivacy = weatherNotice[getI18n(Astro.url).lang];
 const homeHref = `/${getI18n(Astro.url).lang}/`;
@@ -27,6 +28,12 @@ const homeHref = `/${getI18n(Astro.url).lang}/`;
             <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{s.content}</p>
           </div>
         ))}
+        <div>
+          <h2 class="font-display text-xl sm:text-2xl font-semibold mb-3">{c.vi}</h2>
+          <p class="leading-relaxed">{c.disclosure} {c.settings}</p>
+          <a class="block underline mt-3" href="https://www.viator.com/support/privacyPolicy">{c.label} ↗</a>
+          <a class="block underline mt-3" href={homeHref + 'cookie-settings/'}>{c.title}</a>
+        </div>
       </div>
     </div>
   </section>

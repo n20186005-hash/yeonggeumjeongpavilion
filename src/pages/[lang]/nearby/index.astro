@@ -1,4 +1,5 @@
 ---
+import guide from '../../../data/sokcho-map.json';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import NearbyList from '../../../components/NearbyList.astro';
 import { languagesList } from '../../../i18n/ui';
@@ -11,5 +12,8 @@ const { lang } = Astro.params;
 const { label } = copy(lang);
 ---
 <BaseLayout title={label('directory')} description={label('directoryIntro')} path="nearby">
+  <div class="max-w-6xl mx-auto px-4 pt-8">
+    <a class="font-semibold underline underline-offset-4" href={`/${lang}/sokcho-travel-map/`}>{guide[lang].h1} →</a>
+  </div>
   <NearbyList lang={lang} />
 </BaseLayout>

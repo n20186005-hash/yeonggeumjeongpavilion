@@ -510,7 +510,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: June 2026",
+    "lastUpdated": "Last updated: December 2026",
     "sections": [
       {
         "heading": "1. Information Collection",
@@ -518,11 +518,11 @@
       },
       {
         "heading": "2. Use of Information",
-        "content": "Information we collect is used only to provide, maintain and improve our services and to communicate with you. We will not sell or share your personal information with third parties for marketing purposes."
+        "content": "We use inquiries to reply and visit statistics to improve the guide. We may receive a commission for bookings through marked Viator links. Viator handles bookings under its own privacy policy."
       },
       {
         "heading": "3. Cookies & Tracking",
-        "content": "We use cookies and similar tracking technologies to record activity on the site and store certain information. You can instruct your browser to refuse all cookies or to alert you when a cookie is sent."
+        "content": "The Sokcho travel map does not load Google Analytics. Other pages, including this one, load it by default. Google may receive device and page information and use cookies to measure visits. In your browser’s privacy settings, block cookies or clear site data for this domain. Clearing site data also resets the light or dark theme stored in local storage. Blocking cookies alone may still allow network requests."
       },
       {
         "heading": "4. Data Security",
@@ -553,23 +553,16 @@
     ]
   },
   "cookieSettings": {
-    "title": "Cookie Settings",
-    "description": "Manage your cookie preferences.",
-    "essential": {
-      "title": "Strictly Necessary Cookies",
-      "description": "Required for basic site functionality.",
-      "badge": "Always active"
-    },
-    "analytics": {
-      "title": "Analytics Cookies",
-      "description": "Help us understand how visitors interact with the site."
-    },
-    "marketing": {
-      "title": "Marketing Cookies",
-      "description": "Used to track visitors across websites."
-    },
-    "save": "Save preferences",
-    "saved": "Preferences saved!"
+    "title": "Browser and cookie settings",
+    "description": "This page explains your options. It does not save preferences or switch tracking on or off.",
+    "storage": "Browser storage",
+    "how": "In your browser’s privacy settings, block cookies or clear site data for this domain. Clearing site data also resets the light or dark theme stored in local storage. Blocking cookies alone may still allow network requests.",
+    "google": "Google Analytics",
+    "ga": "The Sokcho travel map does not load Google Analytics. Other pages, including this one, load it by default. Google may receive device and page information and use cookies to measure visits.",
+    "vi": "Viator booking links",
+    "disclosure": "Opening a Viator booking link sends referral identifiers to Viator. Viator may process your IP address, browser and referral source and use cookies to attribute bookings.",
+    "settings": "On Viator, use “Cookie Consent” in the footer to change your choices. Other platforms manage their own settings.",
+    "label": "Viator Privacy and Cookies Statement"
   },
   "faq": {
     "title": "Frequently Asked Questions",
